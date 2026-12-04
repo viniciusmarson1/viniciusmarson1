@@ -13,6 +13,9 @@ Today, my main focus is building reliable automated tests, improving QA processe
 - 🧪 Experience with E2E, API, regression, integration, functional, and performance testing
 - 🛠️ Technical point of contact for test automation
 - ⚙️ Experience with CI/CD pipelines and test execution optimization
+- 💻 Experience with JavaScript, TypeScript, and C#
+- 🔌 Experience with API testing and documentation using Swagger
+- 🐳 Familiar with Docker and containerized test environments
 - 🧠 Exploring AI, LLMs, and automation applied to Quality Assurance
 - 📈 Interested in improving testing strategies, reducing flaky tests, and making QA processes more efficient
 
@@ -28,6 +31,7 @@ Today, my main focus is building reliable automated tests, improving QA processe
 
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![C#](https://img.shields.io/badge/C%23-239120?style=flat-square&logo=csharp&logoColor=white)
 
 ### Testing
 
@@ -38,11 +42,13 @@ Today, my main focus is building reliable automated tests, improving QA processe
 
 ### DevOps & Tools
 
+![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 ![Jira](https://img.shields.io/badge/Jira-0052CC?style=flat-square&logo=jira&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=flat-square&logo=postman&logoColor=white)
+![Swagger](https://img.shields.io/badge/Swagger-85EA2D?style=flat-square&logo=swagger&logoColor=black)
 ![JMeter](https://img.shields.io/badge/JMeter-D22128?style=flat-square&logo=apachejmeter&logoColor=white)
 ![SQL](https://img.shields.io/badge/SQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
 
